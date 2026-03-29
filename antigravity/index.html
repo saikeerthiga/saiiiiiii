@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sai Web Solution | Affordable Website Design</title>
+    <meta name="description"
+        content="I build simple, fast, and modern websites for students, small businesses, and personal use. Affordable and clean designs.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <span class="logo-icon">✨</span><span class="logo-text">Sai Web Solution</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact" class="btn btn-primary btn-sm btn-nav">Get Started</a></li>
+                <li><a href="tel:+916383888298" class="btn btn-outline btn-sm btn-nav">📞 Book a Call</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                        <span class="icon-sun">☀️</span>
+                        <span class="icon-moon hidden">🌙</span>
+                    </button>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="container hero-content text-center animate fade-in-up">
+            <span class="pill-badge">Available for Work 🚀</span>
+            <h1 class="hero-title">Affordable Website Design <br><span class="text-gradient">for Everyone.</span></h1>
+            <p class="hero-subtitle">I build simple, fast, and modern websites for students, small businesses, and
+                personal use.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary btn-lg">Get Your Website</a>
+                <a href="#portfolio" class="btn btn-secondary btn-lg">View My Work</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="section bg-card" id="about">
+        <div class="container text-center animate fade-in-up">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-card glassmorphism">
+                <div class="about-text">
+                    <p class="lead">Hi, I'm a passionate developer building the web, one clean website at a time.</p>
+                    <p>I am a B.Tech IT student passionate about web development. I create clean and functional websites
+                        using HTML, CSS, and JavaScript. My goal is to help individuals and small businesses establish a
+                        beautiful online presence without breaking the bank.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="container animate fade-in-up">
+            <h2 class="section-title text-center">My Services</h2>
+            <div class="grid services-grid">
+                <!-- Single Page -->
+                <div class="card service-card">
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon text-gradient">📄</div>
+                    </div>
+                    <h3>Single Page Website</h3>
+                    <div class="price">₹1000</div>
+                    <p>Simple one-page website with basic design and content. Perfect for a quick digital footprint,
+                        personal profile, or landing page.</p>
+                    <ul class="service-features">
+                        <li>Responsive Design</li>
+                        <li>Contact Form</li>
+                        <li>1 Week Delivery</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-block mt-3">Choose Plan</a>
+                </div>
+                <!-- Multi Page -->
+                <div class="card service-card focus">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon text-gradient">📑</div>
+                    </div>
+                    <h3>Multi-Page Website</h3>
+                    <div class="price">₹1500–₹2000</div>
+                    <p>Website with multiple pages like Home, About, Contact, etc. Ideal for businesses or portfolios
+                        needing detailed information.</p>
+                    <ul class="service-features">
+                        <li>3 - 5 Pages</li>
+                        <li>Advanced UI/UX</li>
+                        <li>Basic SEO Setup</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-block mt-3">Choose Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Calculator Section -->
+    <section class="section bg-card" id="pricing-calculator">
+        <div class="container animate fade-in-up">
+            <h2 class="section-title text-center">Estimate Your Cost</h2>
+            <p class="text-center section-subtitle">Get an instant quote tailored to your exact needs with our
+                interactive pricing calculator.</p>
+            <div class="calculator-wrapper glassmorphism">
+                <div class="calculator-form">
+                    <div class="calc-group">
+                        <label for="page-count">Number of Pages</label>
+                        <input type="range" id="page-count" min="1" max="15" value="1" class="calc-slider">
+                        <div class="slider-value"><span id="page-display">1</span> Page(s)</div>
+                    </div>
+                    <div class="calc-options">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="calc-seo" value="1000">
+                            <span class="checkmark"></span>
+                            Basic SEO Setup (+₹<span class="cost-val">1000</span>)
+                        </label>
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="calc-cms" value="2000">
+                            <span class="checkmark"></span>
+                            Content Management System (+₹<span class="cost-val">2000</span>)
+                        </label>
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="calc-ecommerce" value="5000">
+                            <span class="checkmark"></span>
+                            E-Commerce Functionality (+₹<span class="cost-val">5000</span>)
+                        </label>
+                    </div>
+                </div>
+                <div class="calculator-result">
+                    <h3>Estimated Total</h3>
+                    <div class="total-price text-gradient">₹<span id="total-cost">1000</span></div>
+                    <p class="text-muted">Base price includes responsive design, contact form, and premium support.</p>
+                    <a href="#contact" class="btn btn-primary btn-block mt-3" id="book-calculator-btn">Book This
+                        Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+        <div class="container animate fade-in-up">
+            <h2 class="section-title text-center">Why Choose Me?</h2>
+            <div class="grid features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">📱</div>
+                    <h4>Mobile Responsive</h4>
+                    <p>Looks great on phones, tablets, and desktops. Fluid layouts.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <h4>Fast Loading</h4>
+                    <p>Optimized code and assets for lightning-fast page loads.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔍</div>
+                    <h4>Basic SEO Setup</h4>
+                    <p>Built to be friendly for search engines to help you rank.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✨</div>
+                    <h4>Clean UI</h4>
+                    <p>Modern, minimal, and premium aesthetic design patterns.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section bg-card" id="portfolio">
+        <div class="container animate fade-in-up">
+            <h2 class="section-title text-center">Recent Work</h2>
+            <p class="text-center section-subtitle">Take a look at some mockup samples of the quality you can expect.
+            </p>
+            <div class="grid portfolio-grid">
+                <div class="portfolio-item empty-placeholder"
+                    style="display: flex; align-items: center; justify-content: center; background: var(--glass-bg); border: 2px dashed var(--glass-border); text-align: center; padding: 4rem 2rem; min-height: 300px;">
+                    <div>
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">🚀</div>
+                        <h4 style="color: var(--text-main);">Projects Coming Soon</h4>
+                        <p class="text-muted" style="color: var(--text-muted);">I will be adding my real projects to
+                            this section very soon!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section class="section bg-card" id="testimonials">
+        <div class="container animate fade-in-up">
+            <h2 class="section-title text-center">What Clients Say</h2>
+            <p class="text-center section-subtitle">Read what others have to say, or share your own experience!</p>
+
+            <!-- Feedback List Container -->
+            <div id="feedbackList" class="grid testimonials-grid mb-4" style="margin-bottom: 3rem;">
+                <!-- Feedbacks will be dynamically inserted here via JS -->
+            </div>
+
+            <!-- Feedback Form -->
+            <div class="feedback-form-container glassmorphism mt-4"
+                style="max-width: 600px; margin: 0 auto; padding: 2rem; border-radius: 12px; border: 1px solid var(--glass-border);">
+                <h3 class="text-center mb-3" style="color: var(--text-main);">Leave a Review</h3>
+                <form id="feedbackForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="feedbackName" style="color: var(--text-main);">Name / Company</label>
+                        <input type="text" id="feedbackName" required placeholder="Your Name"
+                            style="background-color: transparent; border: 1px solid var(--glass-border); color: var(--text-main); border-radius: 8px; padding: 0.8rem; width: 100%;">
+                    </div>
+                    <div class="form-group">
+                        <label for="feedbackMessage" style="color: var(--text-main);">Your Feedback</label>
+                        <textarea id="feedbackMessage" rows="4" required placeholder="How was your experience?"
+                            style="background-color: transparent; border: 1px solid var(--glass-border); color: var(--text-main); border-radius: 8px; padding: 0.8rem; width: 100%;"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-secondary btn-block">Post Feedback</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section bg-card" id="faq">
+        <div class="container animate fade-in-up">
+            <h2 class="section-title text-center">Frequent Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">What is your typical turnaround time? <span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>For a standard single-page website, my turnaround time is usually 3-5 days. Multi-page
+                            websites typically take 1-2 weeks depending on the complexity and how quickly you can
+                            provide the content.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do you provide domain registration and hosting? <span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Yes, I can assist you with setting up your domain and hosting. I usually recommend
+                            cost-effective hosting platforms that fit your budget.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Will my website be mobile-friendly? <span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Absolutely! All the websites I build are fully responsive, meaning they will look great and
+                            function perfectly on smartphones, tablets, and desktop computers.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Any Queries Section -->
+            <div class="text-center animate fade-in-up"
+                style="padding-top: 3rem; margin-top: 3rem; border-top: 1px solid var(--glass-border);">
+                <h3 style="color: var(--text-main); margin-bottom: 0.5rem;">Have any other queries?</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem;">If you have custom requirements or general
+                    questions, contact me easily below.</p>
+                <a href="https://wa.me/916383888298?text=Hi%20Sai!%20I%20have%20a%20query%20about%20your%20services."
+                    target="_blank" class="btn"
+                    style="display: inline-flex; align-items: center; gap: 0.5rem; justify-content: center; font-weight: bold; background-color: #25D366; color: white; border: none; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: transform 0.3s ease, box-shadow 0.3s ease; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);">
+                    <span style="font-size: 1.2rem;">💬</span> Message on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section bg-dark text-white" id="contact">
+        <div class="container animate fade-in-up">
+            <h2 class="section-title text-center text-white">Let's Work Together</h2>
+            <p class="text-center section-subtitle text-light-opacity">Ready to get your website? Choose how you'd like
+                to reach out!</p>
+
+            <div class="contact-grid">
+                <!-- LEFT COLUMN: Book Order Form -->
+                <div class="contact-form-container">
+                    <h3 class="text-white"><i class="fas fa-edit mr-2"></i> Book an Order</h3>
+                    <p class="text-light-opacity mb-4">Fill in your details and I'll get back to you within 24 hours.</p>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="What kind of website are you looking for?"></textarea>
+                        </div>
+                        <button type="submit" id="bookOrderBtn" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane mr-2"></i> Book Order
+                        </button>
+                    </form>
+                    <div id="formSuccess" class="form-success hidden">
+                        <p>✅ Order booked! I'll reach out to you within 24 hours.</p>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN: WhatsApp & Socials -->
+                <div class="contact-info-column" style="display: flex; flex-direction: column; gap: 2rem;">
+                    <!-- WhatsApp Card -->
+                    <div class="contact-card">
+                        <div class="text-center">
+                            <div style="font-size: 3rem; margin-bottom: 1rem;">📱</div>
+                            <h3 class="text-white">Chat on WhatsApp</h3>
+                            <p class="text-light-opacity mb-4">Share your requirements and features — I'll give you a custom quote right away!</p>
+                            <a href="https://wa.me/916383888298?text=Hi%20Sai!%20I%20want%20to%20discuss%20more%20details%20about%20my%20website.%20Here%20are%20my%20requirements%3A%0A%0A"
+                               target="_blank"
+                               class="btn whatsapp-btn btn-block">
+                                <i class="fab fa-whatsapp"></i> Add Details on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Methods List -->
+                    <div class="contact-methods-list">
+                        <h4 class="text-white mb-3" style="font-size: 1.1rem; opacity: 0.9;">More Ways to Reach Me</h4>
+                        
+                        <a href="mailto:saivijay1427@gmail.com" class="contact-method">
+                            <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                            <span class="method-text">saivijay1427@gmail.com</span>
+                        </a>
+
+                        <a href="tel:+916383888298" class="contact-method">
+                            <div class="icon-box"><i class="fas fa-phone"></i></div>
+                            <span class="method-text">+91 63838 88298</span>
+                        </a>
+
+                        <a href="https://instagram.com/sai_web_solution" target="_blank" class="contact-method">
+                            <div class="icon-box instagram-btn"><i class="fab fa-instagram"></i></div>
+                            <span class="method-text">@sai_web_solution</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <div class="footer-logo">
+                <span class="logo-icon">✨</span><span class="logo-text">SWS</span>
+            </div>
+            <p>&copy; 2026 Sai Web Solution | Built by A Passionate B.Tech Student</p>
+        </div>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
